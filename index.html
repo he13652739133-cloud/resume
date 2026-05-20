@@ -1,0 +1,1081 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="陈乐 - 外贸业务助理 / 外贸助理动态简历">
+  <title>陈乐 | 外贸业务助理动态简历</title>
+  <style>
+    :root {
+      --ink: #172026;
+      --muted: #5d6872;
+      --line: #dfe5e8;
+      --paper: #fbfaf7;
+      --panel: #ffffff;
+      --green: #167761;
+      --teal: #0f8a9d;
+      --coral: #d85c4a;
+      --gold: #b78124;
+      --shadow: 0 18px 50px rgba(23, 32, 38, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background:
+        linear-gradient(135deg, rgba(22, 119, 97, 0.10), transparent 34%),
+        linear-gradient(315deg, rgba(216, 92, 74, 0.12), transparent 36%),
+        var(--paper);
+      font-family: "Microsoft YaHei", "PingFang SC", "Segoe UI", Arial, sans-serif;
+      line-height: 1.65;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button,
+    .button {
+      min-height: 42px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 0 14px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: var(--panel);
+      color: var(--ink);
+      cursor: pointer;
+      font: inherit;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+
+    button:hover,
+    .button:hover {
+      transform: translateY(-1px);
+      border-color: rgba(15, 138, 157, 0.45);
+      box-shadow: 0 10px 24px rgba(23, 32, 38, 0.10);
+    }
+
+    .button.primary {
+      background: var(--ink);
+      color: white;
+      border-color: var(--ink);
+    }
+
+    .site-shell {
+      width: min(1120px, calc(100% - 32px));
+      margin: 0 auto;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      backdrop-filter: blur(18px);
+      background: rgba(251, 250, 247, 0.82);
+      border-bottom: 1px solid rgba(223, 229, 232, 0.9);
+    }
+
+    .topbar-inner {
+      width: min(1120px, calc(100% - 32px));
+      margin: 0 auto;
+      min-height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .avatar {
+      width: 42px;
+      height: 42px;
+      border-radius: 8px;
+      background: linear-gradient(135deg, var(--green), var(--teal));
+      color: white;
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      flex: 0 0 auto;
+    }
+
+    .brand strong,
+    .brand span {
+      display: block;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .brand span {
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: -2px;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .nav a {
+      padding: 8px 10px;
+      border-radius: 8px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .nav a:hover {
+      background: rgba(255, 255, 255, 0.8);
+      color: var(--ink);
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(300px, 0.72fr);
+      gap: 32px;
+      align-items: start;
+      padding: 44px 0 30px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--green);
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 28px;
+      height: 2px;
+      background: var(--green);
+      display: inline-block;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(44px, 7vw, 82px);
+      line-height: 0.98;
+      letter-spacing: 0;
+    }
+
+    .hero-subtitle {
+      margin: 20px 0 0;
+      color: var(--muted);
+      font-size: 20px;
+      max-width: 720px;
+    }
+
+    .hero-subtitle strong {
+      color: var(--ink);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 28px;
+    }
+
+    .proof-strip {
+      margin-top: 34px;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .proof {
+      border-left: 3px solid var(--green);
+      background: rgba(255, 255, 255, 0.66);
+      padding: 14px 14px 12px;
+      min-height: 104px;
+    }
+
+    .proof:nth-child(2) {
+      border-color: var(--coral);
+    }
+
+    .proof:nth-child(3) {
+      border-color: var(--gold);
+    }
+
+    .proof b {
+      display: block;
+      font-size: 28px;
+      line-height: 1;
+      margin-bottom: 8px;
+    }
+
+    .proof span {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .profile-panel {
+      background: rgba(255, 255, 255, 0.88);
+      border: 1px solid rgba(223, 229, 232, 0.92);
+      border-radius: 8px;
+      box-shadow: var(--shadow);
+      padding: 24px;
+    }
+
+    .profile-panel h2 {
+      margin: 0 0 16px;
+      font-size: 22px;
+    }
+
+    .portrait-wrap {
+      margin: -4px 0 18px;
+      display: grid;
+      grid-template-columns: 118px minmax(0, 1fr);
+      gap: 16px;
+      align-items: center;
+    }
+
+    .portrait {
+      width: 118px;
+      aspect-ratio: 3 / 4;
+      border-radius: 8px;
+      object-fit: cover;
+      object-position: center top;
+      border: 1px solid var(--line);
+      box-shadow: 0 12px 28px rgba(23, 32, 38, 0.12);
+      background: #f3f5f5;
+    }
+
+    .portrait-copy b {
+      display: block;
+      font-size: 24px;
+      line-height: 1.1;
+    }
+
+    .portrait-copy span {
+      display: block;
+      margin-top: 8px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .contact-grid {
+      display: grid;
+      gap: 10px;
+    }
+
+    .contact-item {
+      display: grid;
+      grid-template-columns: 28px minmax(0, 1fr);
+      align-items: start;
+      gap: 10px;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .contact-item:last-child {
+      border-bottom: 0;
+    }
+
+    .contact-item i {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      display: grid;
+      place-items: center;
+      background: rgba(15, 138, 157, 0.10);
+      color: var(--teal);
+    }
+
+    .contact-item span {
+      display: block;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .contact-item b {
+      overflow-wrap: anywhere;
+    }
+
+    .availability {
+      margin-top: 18px;
+      padding: 14px;
+      background: rgba(183, 129, 36, 0.12);
+      border: 1px solid rgba(183, 129, 36, 0.26);
+      border-radius: 8px;
+      color: #694712;
+    }
+
+    section {
+      padding: 54px 0;
+    }
+
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: end;
+      gap: 20px;
+      margin-bottom: 22px;
+    }
+
+    .section-head h2 {
+      margin: 0;
+      font-size: 30px;
+      line-height: 1.15;
+    }
+
+    .section-head p {
+      margin: 6px 0 0;
+      color: var(--muted);
+      max-width: 640px;
+    }
+
+    .tabs {
+      display: inline-flex;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 4px;
+      flex: 0 0 auto;
+    }
+
+    .tab {
+      min-height: 34px;
+      border: 0;
+      box-shadow: none;
+      background: transparent;
+      padding: 0 12px;
+      color: var(--muted);
+    }
+
+    .tab.is-active {
+      background: var(--ink);
+      color: white;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.86);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 20px;
+      min-height: 188px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow);
+    }
+
+    .card .tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--teal);
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    .card h3 {
+      margin: 0 0 8px;
+      font-size: 20px;
+    }
+
+    .card p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .timeline {
+      position: relative;
+      display: grid;
+      gap: 18px;
+    }
+
+    .timeline::before {
+      content: "";
+      position: absolute;
+      left: 14px;
+      top: 10px;
+      bottom: 10px;
+      width: 2px;
+      background: var(--line);
+    }
+
+    .timeline-item {
+      position: relative;
+      display: grid;
+      grid-template-columns: 110px minmax(0, 1fr);
+      gap: 24px;
+      padding-left: 42px;
+      opacity: 1;
+      transform: translateY(0);
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+
+    .timeline-item::before {
+      content: "";
+      position: absolute;
+      left: 6px;
+      top: 9px;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: var(--paper);
+      border: 4px solid var(--green);
+      z-index: 1;
+    }
+
+    .timeline-date {
+      color: var(--green);
+      font-weight: 800;
+      line-height: 1.35;
+    }
+
+    .timeline-body {
+      background: rgba(255, 255, 255, 0.86);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 18px 20px;
+    }
+
+    .timeline-body h3 {
+      margin: 0 0 8px;
+      font-size: 20px;
+    }
+
+    .timeline-body ul {
+      margin: 10px 0 0;
+      padding-left: 19px;
+      color: var(--muted);
+    }
+
+    .timeline-body li + li {
+      margin-top: 8px;
+    }
+
+    .skill-board {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 18px;
+      align-items: start;
+    }
+
+    .skill-stack {
+      display: grid;
+      gap: 12px;
+    }
+
+    .skill-row {
+      background: rgba(255, 255, 255, 0.86);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 14px;
+    }
+
+    .skill-title {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      font-weight: 800;
+    }
+
+    .bar {
+      height: 8px;
+      border-radius: 99px;
+      background: #edf1f2;
+      margin-top: 11px;
+      overflow: hidden;
+    }
+
+    .bar span {
+      display: block;
+      height: 100%;
+      width: 0;
+      background: linear-gradient(90deg, var(--green), var(--teal));
+      border-radius: inherit;
+      transition: width 0.9s ease;
+    }
+
+    .tool-cloud {
+      background: rgba(255, 255, 255, 0.86);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 18px;
+    }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .chip {
+      border: 1px solid rgba(15, 138, 157, 0.26);
+      border-radius: 999px;
+      padding: 7px 11px;
+      background: rgba(15, 138, 157, 0.08);
+      color: #0b6370;
+      font-weight: 700;
+      font-size: 14px;
+    }
+
+    .cta {
+      margin: 40px 0 64px;
+      padding: 28px;
+      border-radius: 8px;
+      background: var(--ink);
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .cta h2 {
+      margin: 0 0 6px;
+      font-size: 28px;
+    }
+
+    .cta p {
+      margin: 0;
+      color: rgba(255, 255, 255, 0.72);
+    }
+
+    .cta .button {
+      background: white;
+      color: var(--ink);
+      flex: 0 0 auto;
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .hero .reveal {
+      opacity: 1;
+      transform: none;
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .toast {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      z-index: 30;
+      padding: 12px 14px;
+      border-radius: 8px;
+      background: var(--ink);
+      color: white;
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(12px);
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+
+    .toast.is-showing {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 860px) {
+      .nav {
+        display: none;
+      }
+
+      .hero {
+        min-height: auto;
+        grid-template-columns: 1fr;
+        padding-top: 36px;
+      }
+
+      .proof-strip,
+      .grid,
+      .skill-board {
+        grid-template-columns: 1fr;
+      }
+
+      .section-head {
+        align-items: start;
+        flex-direction: column;
+      }
+
+      .timeline-item {
+        grid-template-columns: 1fr;
+        gap: 8px;
+      }
+
+      .cta {
+        align-items: stretch;
+        flex-direction: column;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .site-shell,
+      .topbar-inner {
+        width: min(100% - 20px, 1120px);
+      }
+
+      h1 {
+        font-size: 42px;
+      }
+
+      .hero-subtitle {
+        font-size: 17px;
+      }
+
+      .profile-panel,
+      .timeline-body,
+      .card,
+      .cta {
+        padding: 16px;
+      }
+
+      .portrait-wrap {
+        grid-template-columns: 92px minmax(0, 1fr);
+      }
+
+      .portrait {
+        width: 92px;
+      }
+
+      .hero-actions .button,
+      .hero-actions button {
+        width: 100%;
+      }
+    }
+
+    @media print {
+      .topbar,
+      .hero-actions,
+      .tabs,
+      .cta,
+      .toast {
+        display: none;
+      }
+
+      body {
+        background: white;
+      }
+
+      .hero,
+      section {
+        padding: 18px 0;
+      }
+
+      .card,
+      .profile-panel,
+      .timeline-body,
+      .tool-cloud,
+      .skill-row {
+        box-shadow: none;
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#top" aria-label="返回顶部">
+        <span class="avatar">陈</span>
+        <span>
+          <strong>陈乐</strong>
+          <span>外贸业务助理 / 外贸助理</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="页面导航">
+        <a href="#highlights">优势</a>
+        <a href="#experience">经历</a>
+        <a href="#projects">项目</a>
+        <a href="#skills">技能</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="site-shell">
+    <section class="hero">
+      <div class="hero-copy reveal">
+        <div class="eyebrow">正在寻找外贸业务助理机会</div>
+        <h1>陈乐</h1>
+        <p class="hero-subtitle">
+          国际经济与贸易本科背景，已在手机 3C 配件工贸一体化公司完成真实外贸订单跟进、
+          客户开拓和展会转化工作。核心优势是 <strong>懂流程、能跟单、会沟通、敢开拓</strong>。
+        </p>
+        <div class="hero-actions" aria-label="快捷操作">
+          <a class="button primary" href="mailto:cherylc0128@gmail.com" title="发送邮件">
+            <i data-lucide="mail"></i>
+            邮件联系
+          </a>
+          <button type="button" data-copy="13528372207" title="复制电话">
+            <i data-lucide="copy"></i>
+            复制电话
+          </button>
+          <a class="button" href="Chen-Le-Resume.pdf" target="_blank" rel="noreferrer" title="查看 PDF 简历">
+            <i data-lucide="file-text"></i>
+            PDF 简历
+          </a>
+          <button type="button" onclick="window.print()" title="打印或保存为 PDF">
+            <i data-lucide="printer"></i>
+            打印
+          </button>
+        </div>
+        <div class="proof-strip" id="highlights">
+          <div class="proof">
+            <b><span class="count" data-target="20">0</span>万+</b>
+            <span>巴林新客户累计订单额，完成首单后实现批量复购</span>
+          </div>
+          <div class="proof">
+            <b><span class="count" data-target="14">0</span>万</b>
+            <span>土耳其沉寂老客户盘活返单额，实现订单从 0 突破</span>
+          </div>
+          <div class="proof">
+            <b><span class="count" data-target="2">0</span>次</b>
+            <span>全程参与香港环球资源电子展，覆盖邀约、接待、跟进</span>
+          </div>
+        </div>
+      </div>
+
+      <aside class="profile-panel reveal" aria-label="基本信息">
+        <div class="portrait-wrap">
+          <img class="portrait" src="profile-photo.jpg" alt="陈乐职业照">
+          <div class="portrait-copy">
+            <b>陈乐</b>
+            <span>23 岁 · 广东 · 本科<br>外贸业务助理 / 外贸助理</span>
+          </div>
+        </div>
+        <h2>基本信息</h2>
+        <div class="contact-grid">
+          <div class="contact-item">
+            <i data-lucide="phone"></i>
+            <div><span>电话</span><b>13528372207</b></div>
+          </div>
+          <div class="contact-item">
+            <i data-lucide="mail"></i>
+            <div><span>邮箱</span><b>cherylc0128@gmail.com</b></div>
+          </div>
+          <div class="contact-item">
+            <i data-lucide="map-pin"></i>
+            <div><span>所在地</span><b>广东</b></div>
+          </div>
+          <div class="contact-item">
+            <i data-lucide="graduation-cap"></i>
+            <div><span>学历</span><b>本科 · 五邑大学 · 国际经济与贸易</b></div>
+          </div>
+          <div class="contact-item">
+            <i data-lucide="languages"></i>
+            <div><span>英语</span><b>CET-6，可独立英文邮件沟通</b></div>
+          </div>
+        </div>
+        <div class="availability">
+          持有 C1D 驾驶证、港澳通行证，可配合展会、客户接待及短期出差安排。
+        </div>
+      </aside>
+    </section>
+
+    <section class="reveal" aria-labelledby="value-title">
+      <div class="section-head">
+        <div>
+          <h2 id="value-title">招聘方一眼能看到的匹配点</h2>
+          <p>围绕外贸助理岗位，把原简历中的实操经历拆成更容易扫读的业务价值。</p>
+        </div>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="tag"><i data-lucide="workflow"></i> 全流程跟单</div>
+          <h3>从询盘到交付都能接住</h3>
+          <p>回复询盘、制作 RFQ 报价、拟定 PI、安排样品、跟进生产货期并保障订单交付。</p>
+        </article>
+        <article class="card">
+          <div class="tag"><i data-lucide="target"></i> 客户开拓</div>
+          <h3>有真实新增客户结果</h3>
+          <p>成功开拓巴林新客户，首单 10 万元人民币，并通过持续服务推动批量复购。</p>
+        </article>
+        <article class="card">
+          <div class="tag"><i data-lucide="handshake"></i> 客户维护</div>
+          <h3>能激活沉寂客户</h3>
+          <p>针对土耳其老客户重新梳理需求并制定沟通策略，实现累计 14 万元人民币返单。</p>
+        </article>
+        <article class="card">
+          <div class="tag"><i data-lucide="presentation"></i> 展会营销</div>
+          <h3>熟悉展前展中展后节奏</h3>
+          <p>参与香港环球资源电子展，覆盖客户邀约、现场接待、产品介绍和意向客户跟进。</p>
+        </article>
+        <article class="card">
+          <div class="tag"><i data-lucide="messages-square"></i> 英文沟通</div>
+          <h3>能承担商务邮件沟通</h3>
+          <p>CET-6 英语水平，有海外客户来访接待经验，能围绕需求、报价、交期持续沟通。</p>
+        </article>
+        <article class="card">
+          <div class="tag"><i data-lucide="blocks"></i> 协作推进</div>
+          <h3>能联动产品、财务、PMC、工厂</h3>
+          <p>在订单执行中整合跨部门资源，推进货期协调、生产跟进和交付问题处理。</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience" class="reveal" aria-labelledby="experience-title">
+      <div class="section-head">
+        <div>
+          <h2 id="experience-title">经历时间线</h2>
+          <p>把教育、工作和关键项目串起来，方便 HR 快速判断成长路径和岗位稳定性。</p>
+        </div>
+        <div class="tabs" role="tablist" aria-label="经历筛选">
+          <button class="tab is-active" type="button" data-filter="all">全部</button>
+          <button class="tab" type="button" data-filter="work">工作</button>
+          <button class="tab" type="button" data-filter="project">项目</button>
+        </div>
+      </div>
+
+      <div class="timeline">
+        <article class="timeline-item" data-type="work">
+          <div class="timeline-date">2025.05<br>至今</div>
+          <div class="timeline-body">
+            <h3>外贸业务助理 · 手机 3C 配件工贸一体化公司</h3>
+            <ul>
+              <li>完整跟进外贸业务流程：询盘回复、RFQ 报价、PI 制作、样品寄送、订单执行监控。</li>
+              <li>开拓巴林新客户并完成首单，订单金额达 10 万元人民币，后续累计订单额达 20 万元人民币。</li>
+              <li>盘活土耳其沉寂老客户，实现订单从 0 突破，累计返单金额 14 万元人民币。</li>
+              <li>联动产品、财务、PMC、工厂等部门，提高订单执行效率并保障交付。</li>
+            </ul>
+          </div>
+        </article>
+        <article class="timeline-item" data-type="project">
+          <div class="timeline-date">2026.04</div>
+          <div class="timeline-body">
+            <h3>核心成员 · 香港环球资源电子展项目</h3>
+            <ul>
+              <li>制定客户邀约方案，通过邮件、电话、社交媒体等渠道邀请潜在客户。</li>
+              <li>现场接待客户，介绍产品特点、优势及应用场景，收集需求信息。</li>
+              <li>展后整理意向客户并制定跟进计划，持续提供产品资料与解决方案。</li>
+            </ul>
+          </div>
+        </article>
+        <article class="timeline-item" data-type="project">
+          <div class="timeline-date">2025.07</div>
+          <div class="timeline-body">
+            <h3>主要负责人 · 巴林新客户开拓项目</h3>
+            <ul>
+              <li>收集巴林市场信息，分析市场趋势与潜在机会，为进入策略提供依据。</li>
+              <li>接待客户来访并介绍生产流程、质量控制体系及售后服务保障。</li>
+              <li>跟进生产进度、物流运输和交付问题，确保货物按时安全到达客户手中。</li>
+            </ul>
+          </div>
+        </article>
+        <article class="timeline-item" data-type="work">
+          <div class="timeline-date">2021.09<br>2025.06</div>
+          <div class="timeline-body">
+            <h3>国际经济与贸易 · 五邑大学</h3>
+            <ul>
+              <li>主修国际贸易实务、外贸英语、跨境电商实务、高级商务英语、市场营销、电子商务。</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="reveal" aria-labelledby="projects-title">
+      <div class="section-head">
+        <div>
+          <h2 id="projects-title">项目亮点</h2>
+          <p>用结果和职责强化“可以马上进入外贸助理岗位”的信号。</p>
+        </div>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="tag"><i data-lucide="badge-dollar-sign"></i> 成交结果</div>
+          <h3>巴林客户从 0 到复购</h3>
+          <p>从市场调研、来访接待、需求解答到订单执行全程参与，推动首单成交并积累复购。</p>
+        </article>
+        <article class="card">
+          <div class="tag"><i data-lucide="scan-search"></i> 需求洞察</div>
+          <h3>针对不同客户定制跟进</h3>
+          <p>按客户群体特点设计邀约内容，展后对意向客户分类整理，提升后续沟通效率。</p>
+        </article>
+        <article class="card">
+          <div class="tag"><i data-lucide="truck"></i> 交付保障</div>
+          <h3>能跟生产也能跟物流</h3>
+          <p>协调生产进度、质量要求和货物运输，及时处理过程问题，让客户获得稳定交付体验。</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="reveal" aria-labelledby="skills-title">
+      <div class="section-head">
+        <div>
+          <h2 id="skills-title">技能与工具</h2>
+          <p>将简历技能转换成岗位可用能力，招聘方不需要从长段文字里找重点。</p>
+        </div>
+      </div>
+      <div class="skill-board">
+        <div class="skill-stack">
+          <div class="skill-row">
+            <div class="skill-title"><span>外贸流程</span><span>熟练</span></div>
+            <div class="bar"><span data-width="92%"></span></div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-title"><span>客户沟通</span><span>熟练</span></div>
+            <div class="bar"><span data-width="88%"></span></div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-title"><span>展会接待</span><span>有实战</span></div>
+            <div class="bar"><span data-width="86%"></span></div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-title"><span>数据整理</span><span>基础可用</span></div>
+            <div class="bar"><span data-width="72%"></span></div>
+          </div>
+        </div>
+        <div class="tool-cloud">
+          <h3>常用工具</h3>
+          <div class="chips" aria-label="工具列表">
+            <span class="chip">网易外贸通</span>
+            <span class="chip">麦穗获客</span>
+            <span class="chip">WhatsApp</span>
+            <span class="chip">微信</span>
+            <span class="chip">飞书文档</span>
+            <span class="chip">PPT</span>
+            <span class="chip">Canva</span>
+            <span class="chip">Excel</span>
+          </div>
+          <p style="margin:16px 0 0;color:var(--muted);">
+            可独立处理英文邮件沟通，能快速学习新工具并适应外贸业务节奏。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <aside class="cta reveal">
+      <div>
+        <h2>适合外贸业务助理、外贸助理岗位</h2>
+        <p>如果岗位需要“跟单 + 客户沟通 + 展会支持 + 基础开发”，这份经历能快速对上。</p>
+      </div>
+      <a class="button" href="mailto:cherylc0128@gmail.com?subject=外贸助理岗位沟通" title="邮件联系陈乐">
+        <i data-lucide="send"></i>
+        立即联系
+      </a>
+    </aside>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">已复制</div>
+
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script>
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.16 });
+
+    document.querySelectorAll('.reveal').forEach((item) => revealObserver.observe(item));
+
+    const countObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        const node = entry.target;
+        const target = Number(node.dataset.target);
+        const duration = 900;
+        const start = performance.now();
+
+        const step = (now) => {
+          const progress = Math.min((now - start) / duration, 1);
+          const eased = 1 - Math.pow(1 - progress, 3);
+          node.textContent = Math.round(target * eased);
+          if (progress < 1) requestAnimationFrame(step);
+        };
+
+        requestAnimationFrame(step);
+        countObserver.unobserve(node);
+      });
+    }, { threshold: 0.7 });
+
+    document.querySelectorAll('.count').forEach((item) => countObserver.observe(item));
+
+    const skillObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        entry.target.querySelectorAll('.bar span').forEach((bar) => {
+          bar.style.width = bar.dataset.width;
+        });
+        skillObserver.unobserve(entry.target);
+      });
+    }, { threshold: 0.24 });
+
+    const skills = document.querySelector('#skills');
+    if (skills) skillObserver.observe(skills);
+
+    document.querySelectorAll('[data-copy]').forEach((button) => {
+      button.addEventListener('click', async () => {
+        const value = button.dataset.copy;
+        try {
+          await navigator.clipboard.writeText(value);
+          showToast('已复制电话：' + value);
+        } catch (error) {
+          showToast('复制失败，请手动复制：' + value);
+        }
+      });
+    });
+
+    document.querySelectorAll('.tab').forEach((tab) => {
+      tab.addEventListener('click', () => {
+        document.querySelectorAll('.tab').forEach((item) => item.classList.remove('is-active'));
+        tab.classList.add('is-active');
+        const filter = tab.dataset.filter;
+
+        document.querySelectorAll('.timeline-item').forEach((item) => {
+          const matched = filter === 'all' || item.dataset.type === filter;
+          item.style.display = matched ? 'grid' : 'none';
+        });
+      });
+    });
+
+    function showToast(message) {
+      const toast = document.querySelector('#toast');
+      toast.textContent = message;
+      toast.classList.add('is-showing');
+      window.clearTimeout(showToast.timer);
+      showToast.timer = window.setTimeout(() => toast.classList.remove('is-showing'), 1800);
+    }
+
+    if (window.lucide) {
+      window.lucide.createIcons({ attrs: { width: 18, height: 18, 'stroke-width': 2 } });
+    }
+  </script>
+</body>
+</html>
